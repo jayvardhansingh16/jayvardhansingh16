@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · jayvardhansingh16</sub></p>
 <h1>Jayvardhansingh_JD</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>STUDENT</h2>
 <p>CSE (AI-ML) Student
 #working on Financial Analysist (Stock Market &amp; Trading)
 #Current Working on personal Finance algo Indicator Web.</p>
